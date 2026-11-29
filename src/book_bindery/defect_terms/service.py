@@ -1,0 +1,9 @@
+from .index import evaluate
+
+
+def run(case: dict, prior: dict) -> dict:
+    if "spine_symptoms" not in prior:
+        raise ValueError("缺少前置结果 spine_symptoms")
+    if "edition_lots" not in prior:
+        raise ValueError("缺少前置结果 edition_lots")
+    return evaluate(case, prior["spine_symptoms"], prior["edition_lots"])

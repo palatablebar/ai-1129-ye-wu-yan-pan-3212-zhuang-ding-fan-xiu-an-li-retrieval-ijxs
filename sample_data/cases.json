@@ -1,0 +1,634 @@
+{
+  "normal": {
+    "name": "精装内芯同纸批返修",
+    "query": "书脊",
+    "defect": {
+      "ticket": "BZ-1127",
+      "known_at": "2026-11-26T10:00:00+08:00",
+      "paper_type": "80g 铜版纸",
+      "paper_lot": "HS-0821",
+      "binding": "无线胶装",
+      "coated": true,
+      "pull_n": 16,
+      "zones": [
+        "书脊",
+        "前环衬"
+      ]
+    },
+    "aliases": {
+      "书脊": [
+        "胶口"
+      ],
+      "扯页": [
+        "拉页"
+      ]
+    },
+    "plant_tools": [
+      "切纸刀",
+      "PUR 胶装机",
+      "定型压书机"
+    ],
+    "review_window_days": 28,
+    "limit": 6,
+    "repairs": [
+      {
+        "id": "B-17",
+        "title": "旅行画册 · 书脊光面脱胶",
+        "technique": "PUR 二次开槽",
+        "lot": "HS-0821",
+        "zones": [
+          "书脊",
+          "前环衬"
+        ],
+        "observation": "书脊出现片状脱胶，轻拉页见胶口残膜。",
+        "revision": 2,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-17",
+        "title": "旅行画册 · 新补工艺",
+        "technique": "热熔胶补刷",
+        "lot": "HS-0821",
+        "zones": [
+          "书脊"
+        ],
+        "observation": "书脊疑为过量涂胶。",
+        "revision": 3,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-12-02T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-21",
+        "title": "校友年鉴 · 封面拉裂",
+        "technique": "低温整形复合",
+        "lot": "HS-0821",
+        "zones": [
+          "书脊"
+        ],
+        "observation": "ＰＵＲ胶口过脆，书脊被前封拉扯成脆裂片。",
+        "revision": 1,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-45",
+        "title": "海岸植物 · 前环衬空刷",
+        "technique": "PUR 二次开槽",
+        "lot": "HS-0907",
+        "zones": [
+          "前环衬"
+        ],
+        "observation": "前环衬邻接书脊缺胶，拉页 19N。",
+        "revision": 1,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-62",
+        "title": "配方手册 · 热胶复涂",
+        "technique": "热熔胶补刷",
+        "lot": "HS-0821",
+        "zones": [
+          "书脊"
+        ],
+        "observation": "书脊胶口分层并形成碎屑。",
+        "revision": 1,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-86",
+        "title": "市志宣纸折页",
+        "technique": "纱布冷胶",
+        "lot": "HS-0321",
+        "zones": [
+          "折页"
+        ],
+        "observation": "折页往复后出现断裂。",
+        "revision": 1,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      }
+    ],
+    "procedures": [
+      {
+        "technique": "PUR 二次开槽",
+        "coated_ok": true,
+        "min_pull": 10,
+        "max_pull": 95,
+        "equipment": [
+          "切纸刀",
+          "PUR 胶装机"
+        ],
+        "approval": "RP-24A",
+        "materials": [
+          "80g 铜版纸",
+          "100g 道林纸"
+        ],
+        "binding": [
+          "无线胶装"
+        ]
+      },
+      {
+        "technique": "低温整形复合",
+        "coated_ok": true,
+        "min_pull": 8,
+        "max_pull": 95,
+        "equipment": [
+          "定型压书机"
+        ],
+        "approval": "RP-18B",
+        "materials": [
+          "80g 铜版纸",
+          "100g 道林纸"
+        ],
+        "binding": [
+          "无线胶装"
+        ]
+      },
+      {
+        "technique": "热熔胶补刷",
+        "coated_ok": false,
+        "min_pull": 5,
+        "max_pull": 95,
+        "equipment": [],
+        "approval": "RP-2C",
+        "materials": [
+          "80g 铜版纸",
+          "100g 道林纸"
+        ],
+        "binding": [
+          "无线胶装"
+        ]
+      }
+    ],
+    "followups": [
+      {
+        "repair_id": "B-17",
+        "technique": "PUR 二次开槽",
+        "observed": "2026-10-29T10:00:00+08:00",
+        "recurrence": false,
+        "window_days": 42,
+        "verified": true
+      },
+      {
+        "repair_id": "B-45",
+        "technique": "PUR 二次开槽",
+        "observed": "2026-10-29T10:00:00+08:00",
+        "recurrence": true,
+        "window_days": 42,
+        "verified": true
+      },
+      {
+        "repair_id": "B-33",
+        "technique": "PUR 二次开槽",
+        "observed": "2026-11-27T10:00:00+08:00",
+        "recurrence": true,
+        "window_days": 42,
+        "verified": true
+      },
+      {
+        "repair_id": "B-21",
+        "technique": "低温整形复合",
+        "observed": "2026-10-29T10:00:00+08:00",
+        "recurrence": false,
+        "window_days": 42,
+        "verified": true
+      }
+    ]
+  },
+  "edge": {
+    "name": "新纸批无切纸刀",
+    "query": "书脊",
+    "defect": {
+      "ticket": "BZ-1127",
+      "known_at": "2026-11-26T10:00:00+08:00",
+      "paper_type": "80g 铜版纸",
+      "paper_lot": "HS-0922",
+      "binding": "无线胶装",
+      "coated": true,
+      "pull_n": 16,
+      "zones": [
+        "书脊",
+        "前环衬"
+      ]
+    },
+    "aliases": {
+      "书脊": [
+        "胶口"
+      ],
+      "扯页": [
+        "拉页"
+      ]
+    },
+    "plant_tools": [
+      "PUR 胶装机",
+      "定型压书机"
+    ],
+    "review_window_days": 28,
+    "limit": 6,
+    "repairs": [
+      {
+        "id": "B-17",
+        "title": "旅行画册 · 书脊光面脱胶",
+        "technique": "PUR 二次开槽",
+        "lot": "HS-0821",
+        "zones": [
+          "书脊",
+          "前环衬"
+        ],
+        "observation": "书脊出现片状脱胶，轻拉页见胶口残膜。",
+        "revision": 2,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-17",
+        "title": "旅行画册 · 新补工艺",
+        "technique": "热熔胶补刷",
+        "lot": "HS-0821",
+        "zones": [
+          "书脊"
+        ],
+        "observation": "书脊疑为过量涂胶。",
+        "revision": 3,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-12-02T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-21",
+        "title": "校友年鉴 · 封面拉裂",
+        "technique": "低温整形复合",
+        "lot": "HS-0821",
+        "zones": [
+          "书脊"
+        ],
+        "observation": "ＰＵＲ胶口过脆，书脊被前封拉扯成脆裂片。",
+        "revision": 1,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-45",
+        "title": "海岸植物 · 前环衬空刷",
+        "technique": "PUR 二次开槽",
+        "lot": "HS-0907",
+        "zones": [
+          "前环衬"
+        ],
+        "observation": "前环衬邻接书脊缺胶，拉页 19N。",
+        "revision": 1,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-62",
+        "title": "配方手册 · 热胶复涂",
+        "technique": "热熔胶补刷",
+        "lot": "HS-0821",
+        "zones": [
+          "书脊"
+        ],
+        "observation": "书脊胶口分层并形成碎屑。",
+        "revision": 1,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-86",
+        "title": "市志宣纸折页",
+        "technique": "纱布冷胶",
+        "lot": "HS-0321",
+        "zones": [
+          "折页"
+        ],
+        "observation": "折页往复后出现断裂。",
+        "revision": 1,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      }
+    ],
+    "procedures": [
+      {
+        "technique": "PUR 二次开槽",
+        "coated_ok": true,
+        "min_pull": 10,
+        "max_pull": 95,
+        "equipment": [
+          "切纸刀",
+          "PUR 胶装机"
+        ],
+        "approval": "RP-24A",
+        "materials": [
+          "80g 铜版纸",
+          "100g 道林纸"
+        ],
+        "binding": [
+          "无线胶装"
+        ]
+      },
+      {
+        "technique": "低温整形复合",
+        "coated_ok": true,
+        "min_pull": 8,
+        "max_pull": 95,
+        "equipment": [
+          "定型压书机"
+        ],
+        "approval": "RP-18B",
+        "materials": [
+          "80g 铜版纸",
+          "100g 道林纸"
+        ],
+        "binding": [
+          "无线胶装"
+        ]
+      },
+      {
+        "technique": "热熔胶补刷",
+        "coated_ok": false,
+        "min_pull": 5,
+        "max_pull": 95,
+        "equipment": [],
+        "approval": "RP-2C",
+        "materials": [
+          "80g 铜版纸",
+          "100g 道林纸"
+        ],
+        "binding": [
+          "无线胶装"
+        ]
+      }
+    ],
+    "followups": [
+      {
+        "repair_id": "B-17",
+        "technique": "PUR 二次开槽",
+        "observed": "2026-10-29T10:00:00+08:00",
+        "recurrence": false,
+        "window_days": 42,
+        "verified": true
+      },
+      {
+        "repair_id": "B-45",
+        "technique": "PUR 二次开槽",
+        "observed": "2026-10-29T10:00:00+08:00",
+        "recurrence": true,
+        "window_days": 42,
+        "verified": true
+      },
+      {
+        "repair_id": "B-33",
+        "technique": "PUR 二次开槽",
+        "observed": "2026-11-27T10:00:00+08:00",
+        "recurrence": true,
+        "window_days": 42,
+        "verified": true
+      },
+      {
+        "repair_id": "B-21",
+        "technique": "低温整形复合",
+        "observed": "2026-10-29T10:00:00+08:00",
+        "recurrence": false,
+        "window_days": 42,
+        "verified": true
+      }
+    ]
+  },
+  "empty": {
+    "name": "透明特种膜开胶",
+    "query": "书脊",
+    "defect": {
+      "ticket": "BZ-1127",
+      "known_at": "2026-11-26T10:00:00+08:00",
+      "paper_type": "透明特种膜",
+      "paper_lot": "HS-0821",
+      "binding": "无线胶装",
+      "coated": true,
+      "pull_n": 16,
+      "zones": [
+        "书脊",
+        "前环衬"
+      ]
+    },
+    "aliases": {
+      "书脊": [
+        "胶口"
+      ],
+      "扯页": [
+        "拉页"
+      ]
+    },
+    "plant_tools": [
+      "切纸刀",
+      "PUR 胶装机",
+      "定型压书机"
+    ],
+    "review_window_days": 28,
+    "limit": 6,
+    "repairs": [
+      {
+        "id": "B-17",
+        "title": "旅行画册 · 书脊光面脱胶",
+        "technique": "PUR 二次开槽",
+        "lot": "HS-0821",
+        "zones": [
+          "书脊",
+          "前环衬"
+        ],
+        "observation": "书脊出现片状脱胶，轻拉页见胶口残膜。",
+        "revision": 2,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-17",
+        "title": "旅行画册 · 新补工艺",
+        "technique": "热熔胶补刷",
+        "lot": "HS-0821",
+        "zones": [
+          "书脊"
+        ],
+        "observation": "书脊疑为过量涂胶。",
+        "revision": 3,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-12-02T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-21",
+        "title": "校友年鉴 · 封面拉裂",
+        "technique": "低温整形复合",
+        "lot": "HS-0821",
+        "zones": [
+          "书脊"
+        ],
+        "observation": "ＰＵＲ胶口过脆，书脊被前封拉扯成脆裂片。",
+        "revision": 1,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-45",
+        "title": "海岸植物 · 前环衬空刷",
+        "technique": "PUR 二次开槽",
+        "lot": "HS-0907",
+        "zones": [
+          "前环衬"
+        ],
+        "observation": "前环衬邻接书脊缺胶，拉页 19N。",
+        "revision": 1,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-62",
+        "title": "配方手册 · 热胶复涂",
+        "technique": "热熔胶补刷",
+        "lot": "HS-0821",
+        "zones": [
+          "书脊"
+        ],
+        "observation": "书脊胶口分层并形成碎屑。",
+        "revision": 1,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      },
+      {
+        "id": "B-86",
+        "title": "市志宣纸折页",
+        "technique": "纱布冷胶",
+        "lot": "HS-0321",
+        "zones": [
+          "折页"
+        ],
+        "observation": "折页往复后出现断裂。",
+        "revision": 1,
+        "completed": "2026-09-16T10:00:00+08:00",
+        "recorded": "2026-09-17T10:00:00+08:00",
+        "applied": true,
+        "paper": "80g 铜版纸"
+      }
+    ],
+    "procedures": [
+      {
+        "technique": "PUR 二次开槽",
+        "coated_ok": true,
+        "min_pull": 10,
+        "max_pull": 95,
+        "equipment": [
+          "切纸刀",
+          "PUR 胶装机"
+        ],
+        "approval": "RP-24A",
+        "materials": [
+          "80g 铜版纸",
+          "100g 道林纸"
+        ],
+        "binding": [
+          "无线胶装"
+        ]
+      },
+      {
+        "technique": "低温整形复合",
+        "coated_ok": true,
+        "min_pull": 8,
+        "max_pull": 95,
+        "equipment": [
+          "定型压书机"
+        ],
+        "approval": "RP-18B",
+        "materials": [
+          "80g 铜版纸",
+          "100g 道林纸"
+        ],
+        "binding": [
+          "无线胶装"
+        ]
+      },
+      {
+        "technique": "热熔胶补刷",
+        "coated_ok": false,
+        "min_pull": 5,
+        "max_pull": 95,
+        "equipment": [],
+        "approval": "RP-2C",
+        "materials": [
+          "80g 铜版纸",
+          "100g 道林纸"
+        ],
+        "binding": [
+          "无线胶装"
+        ]
+      }
+    ],
+    "followups": [
+      {
+        "repair_id": "B-17",
+        "technique": "PUR 二次开槽",
+        "observed": "2026-10-29T10:00:00+08:00",
+        "recurrence": false,
+        "window_days": 42,
+        "verified": true
+      },
+      {
+        "repair_id": "B-45",
+        "technique": "PUR 二次开槽",
+        "observed": "2026-10-29T10:00:00+08:00",
+        "recurrence": true,
+        "window_days": 42,
+        "verified": true
+      },
+      {
+        "repair_id": "B-33",
+        "technique": "PUR 二次开槽",
+        "observed": "2026-11-27T10:00:00+08:00",
+        "recurrence": true,
+        "window_days": 42,
+        "verified": true
+      },
+      {
+        "repair_id": "B-21",
+        "technique": "低温整形复合",
+        "observed": "2026-10-29T10:00:00+08:00",
+        "recurrence": false,
+        "window_days": 42,
+        "verified": true
+      }
+    ]
+  }
+}
